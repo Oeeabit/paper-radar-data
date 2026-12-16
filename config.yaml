@@ -8,7 +8,7 @@ report_dir: reports
 dedup_fuzzy: 0.93
 
 schedule:
-  cron: "30 5 * * *" # 每天北京时间 11:40（UTC 03:40）
+  cron: "29 5 * * *" # 每天北京时间 11:40（UTC 03:40）
   auto_lookback: true
   lookback_mode: adaptive    # 后续自动接着上次成功的检索补查
   first_lookback_days: 14    # 没有成功运行记录时，检索最近两周
