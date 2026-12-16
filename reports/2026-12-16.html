@@ -1,154 +1,157 @@
 <!doctype html><meta charset='utf-8'><title>Paper Radar 2026-12-16</title><body style='max-width:900px;margin:auto;font-family:sans-serif;line-height:1.6'><h1>📡 Paper Radar 日报 2026-12-16</h1>
 <blockquote>
-<p>来源召回：{'arxiv': 592, 'openalex': 375, 'semantic_scholar': 13}　→ 去重后 779　→ 嵌入预筛 24　→ 推送 12　|　嵌入: tfidf　评分: 启发式(无LLM key)</p>
+<p>来源召回：{'arxiv': 329, 'openalex': 370, 'semantic_scholar': 13}　→ 去重后 555　→ 嵌入预筛 24　→ 推送 12　|　嵌入: tfidf　评分: 启发式(无LLM key)</p>
 </blockquote>
-<p>基础检索范围：2026-12-10 至 2026-12-16。</p>
-<h2>越野可通行度导航（6）</h2>
-<h3>1. <a href="https://arxiv.org/abs/2612.18174">ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments</a></h3>
-<ul>
-<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-11　|　来源：arxiv, openalex, semantic_scholar</li>
-<li>作者：Karthik Nambiar, Ayushman Saha, Deepanshu Raj, Sujit P B</li>
-<li><strong>综合分 6.4</strong>　嵌入相关 1.00　质量 0.01</li>
-<li>实验关键词: real-world experiment；作者最高 h-index: 2</li>
-<li>📝 TL;DR：（启发式）可通行度估计与应用：Reliable traversability estimation is challenging in off-road env</li>
-<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。实验线索：real-world experiment</li>
-<li><a href="https://arxiv.org/pdf/2612.18174">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.18174">arXiv</a> · <a href="https://doi.org/10.48550/arxiv.2612.18174">DOI</a></li>
-<li>摘要：Reliable traversability estimation is challenging in off-road environments due to varying terrain conditions and previously unseen obstacles appearing during navigation. This paper presents ZETA-NAV, a zero-shot traversability-aware navigation framework that combines a vision-language model (VLM) with open-vocabulary semantic segmentation to estimate terrain traversability without domain-specific training. The VLM identifies terrain categories and traversability priors, which are localized using open-vocabulary segmentation and combined with LiDAR observations to build navigation costmaps. An …</li>
-<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.18174</code> / <code>dislike</code></li>
-</ul>
-<h3>2. <a href="https://doi.org/10.1109/lra.2026.3754356">Real-Time Perception-Based Terrain-Aware Navigation With Dynamic Replanning for a Reconfigurable Robot</a></h3>
-<ul>
-<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2027-01-01　|　来源：semantic_scholar</li>
-<li>作者：W. K. R. Sachinthana, S. M. B. P. Samarakoon, M. Muthugala, M. R. Elara</li>
-<li><strong>综合分 4.5</strong>　嵌入相关 0.68　质量 0.40</li>
-<li>刊会: Robotics and Automation Letters；作者最高 h-index: 27</li>
-<li>📝 TL;DR：（启发式）可通行度估计与应用：Reconfigurable robots, capable of altering their shape/morphology</li>
-<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。刊会线索：Robotics and Automation Letters</li>
-<li><a href="https://doi.org/10.1109/lra.2026.3754356">DOI</a></li>
-<li>摘要：Reconfigurable robots, capable of altering their shape/morphology to navigate through narrow or confined spaces, require specialized path-planning approaches that leverage their adaptability. This paper proposes a novel online terrain-aware path planner for a reconfigurable robot that dynamically reconfigures paths based on real-time terrain roughness assessments. Unlike conventional methods relying on pre-trained models, the proposed approach utilizes mathematical models applied to real-time perception (RGB and Depth image) information to identify different terrain regions and calculate rough…</li>
-<li>反馈：<code>python -m paper_radar feedback like doi:10.1109/lra.2026.3754356</code> / <code>dislike</code></li>
-</ul>
-<h3>3. <a href="https://arxiv.org/abs/2612.22667">TTRG-Planner: A Robust Multi-Story Global Path Planner</a></h3>
-<ul>
-<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-14　|　来源：arxiv</li>
-<li>作者：Liam Boyle, Davide Plozza, Luca Tognoni, Maurice Brunner, Tommaso Polonelli, Michele Magno</li>
-<li><strong>综合分 4.3</strong>　嵌入相关 0.71　质量 0.18</li>
-<li>作者最高 h-index: 50</li>
-<li>📝 TL;DR：（启发式）可通行度估计与应用：Effective global planning using only onboard sensors is essential</li>
-<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
-<li><a href="https://arxiv.org/pdf/2612.22667">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.22667">arXiv</a></li>
-<li>摘要：Effective global planning using only onboard sensors is essential for autonomous robots operating in large-scale, multi-story environments, particularly in areas too hazardous for humans. However, existing multi-story planners remain limited in their ability to operate directly on raw onboard Simultaneous Localization and Mapping (SLAM) point clouds without manual cleanup, a requirement for autonomous operation in these settings. To address this, we propose the Tomographic Traversal-Risk Graph (TTRG)-planner, which combines point cloud tomography with a robust sampling-based framework. By auto…</li>
-<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.22667</code> / <code>dislike</code></li>
-</ul>
-<h3>4. <a href="https://arxiv.org/abs/2612.24826">Plann3r: Predicting Planning Costs Grounded in 3D</a></h3>
-<ul>
-<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-15　|　来源：arxiv</li>
-<li>作者：Aditya Vadali, Krish Pandya, Vansh Garg, Nishant Chandna, Dustin Craggs, Feras Dayoub 等</li>
-<li><strong>综合分 4.2</strong>　嵌入相关 0.71　质量 0.16</li>
-<li>刊会: CoRL；备注: 2026 Conference on Robot Learning (CoRL); 21 pages, 9 figures</li>
-<li>📝 TL;DR：（启发式）可通行度估计与应用：Planning paths or trajectories for robot navigation requires unde</li>
-<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。刊会线索：CoRL</li>
-<li><a href="https://arxiv.org/pdf/2612.24826">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.24826">arXiv</a></li>
-<li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
-<li>摘要：Planning paths or trajectories for robot navigation requires understanding scene geometry and traversability. Classic approaches rely on accurate 3D maps to define occupancy based planning costs. Learning-based alternatives predict planning costs either in terms of distance to goal or temporal distance between images. However, the former overfits to the scene layout and the latter lacks geometric understanding. Moreover, most of these methods estimate image-level scalar costs, which are not sufficiently informative to effectively guide the robot. In this paper, we propose Plann3r as a 3D groun…</li>
-<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.24826</code> / <code>dislike</code></li>
-</ul>
-<h3>5. <a href="https://arxiv.org/abs/2612.20830">Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments</a></h3>
+<p>基础检索范围：2026-12-13 至 2026-12-16。</p>
+<h2>越野可通行度导航（7）</h2>
+<h3>1. <a href="https://arxiv.org/abs/2612.20830">Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments</a></h3>
 <ul>
 <li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-13　|　来源：arxiv, semantic_scholar</li>
 <li>作者：Zhe Chen, Han Zheng, Yifan Zhang, Yudong Huang, Ming Yang, Tong Qin</li>
-<li><strong>综合分 4.2</strong>　嵌入相关 0.53　质量 0.03</li>
+<li><strong>综合分 6.8</strong>　嵌入相关 1.00　质量 0.03</li>
 <li>实验关键词: real-world experiment, code will be, project page；作者最高 h-index: 8</li>
 <li>📝 TL;DR：（启发式）可通行度估计与应用：Autonomous 3D exploration is a fundamental capability for robots</li>
 <li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。实验线索：real-world experiment、code will be、project page</li>
 <li><a href="https://arxiv.org/pdf/2612.20830">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.20830">arXiv</a></li>
-<li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
 <li>摘要：Autonomous 3D exploration is a fundamental capability for robots performing search-and-rescue operations in unknown and complex environments. The superior terrain adaptability of quadruped robots makes them particularly promising for such applications. However, exploiting their locomotion capabilities for autonomous exploration requires identifying traversable and reachable terrain from incomplete observations and coordinating exploration across different elevations. In this work, we present Quad-Explorer, a voxel-centric autonomous 3Dexploration system for quadruped robots. We introduce a ter…</li>
 <li>反馈：<code>python -m paper_radar feedback like arxiv:2612.20830</code> / <code>dislike</code></li>
 </ul>
-<h3>6. <a href="https://arxiv.org/abs/2612.19473">Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain</a></h3>
+<h3>2. <a href="https://arxiv.org/abs/2612.24727">LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation</a></h3>
 <ul>
-<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-11　|　来源：arxiv, openalex, semantic_scholar</li>
-<li>作者：Yuanjie Lu, Dongqi Han, Zhenyu Hou, Dongsheng Li, Chengzhi Mao, Xuesu Xiao</li>
-<li><strong>综合分 3.9</strong>　嵌入相关 0.55　质量 0.01</li>
-<li>备注: 6pages；实验关键词: real-world experiment；作者最高 h-index: 4</li>
-<li>📝 TL;DR：（启发式）可通行度估计与应用：Autonomous quadruped navigation over rough terrain has primarily</li>
-<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。实验线索：real-world experiment</li>
-<li><a href="https://arxiv.org/pdf/2612.19473">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.19473">arXiv</a></li>
+<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-15　|　来源：arxiv</li>
+<li>作者：Juan Luis Hortelano, Victor Jiménez-Bermejo, Jorge Villagra</li>
+<li><strong>综合分 6.1</strong>　嵌入相关 0.88　质量 0.00</li>
+<li>备注: Published in IEEE Open Journal of Intelligent Transportation Systems, DOI: 10.1109/OJITS.2026.3670457 This version diffe；实验关键词: waymo</li>
+<li>📝 TL;DR：（启发式）可通行度估计与应用：Autonomous vehicles today rely on high-definition maps for naviga</li>
+<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。实验线索：waymo</li>
+<li><a href="https://arxiv.org/pdf/2612.24727">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.24727">arXiv</a> · <a href="https://doi.org/10.1109/ojits.2026.3670457">DOI</a></li>
+<li>摘要：Autonomous vehicles today rely on high-definition maps for navigation and scene understanding. The creation and maintenance of these maps are costly processes that raise the entry bar for the deployment of autonomous driving technologies in the real world. A potential solution to this problem is estimating the drivable area in real time, a capability made possible by recent advancements in sensor technology and particularly relevant for complex urban environments. LiDAR-only methods for detecting drivable area are scarce and typically appear in fusion frameworks with other sensor technologies.…</li>
+<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.24727</code> / <code>dislike</code></li>
+</ul>
+<h3>3. <a href="https://doi.org/10.1109/lra.2026.3752368">Direction-Aware Tomogram Planning for Ground Robots in Multi-Level Buildings</a></h3>
+<ul>
+<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2027-01-01　|　来源：semantic_scholar</li>
+<li>作者：Zi-Yang Liu, Ning-Bo Wang, Li-Yuan Guo, Hao Hu, Zi-Shen Li, C. Shan</li>
+<li><strong>综合分 5.8</strong>　嵌入相关 0.90　质量 0.43</li>
+<li>刊会: Robotics and Automation Letters；作者最高 h-index: 36</li>
+<li>📝 TL;DR：（启发式）可通行度估计与应用：Global navigation in complex 3-D buildings requires geometric tra</li>
+<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。刊会线索：Robotics and Automation Letters</li>
+<li><a href="https://doi.org/10.1109/lra.2026.3752368">DOI</a></li>
+<li>摘要：Global navigation in complex 3-D buildings requires geometric traversability and appropriate motion directions in continuous elevation-changing regions, such as stairs and ramps. Existing multilayer-map and tomogram planners mainly consider traversability and path length, without explicitly modeling dominant stair and ramp directions. This can cause tangential stair entry, lateral motion, and premature turning near stair exits. We therefore propose a direction-aware global planning method. The method constructs a robust height layer from raw tomogram ground heights, estimates dominant directio…</li>
+<li>反馈：<code>python -m paper_radar feedback like doi:10.1109/lra.2026.3752368</code> / <code>dislike</code></li>
+</ul>
+<h3>4. <a href="https://doi.org/10.24433/co.8453406.v1">GeoNav3D: A Spatial-Traversability-Aware Multilevel 3D Navigation Framework for Wheeled Quadrupeds</a></h3>
+<ul>
+<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-14　|　来源：openalex</li>
+<li>作者：Yanyi Li, Chun Liu, Yuzhou Li, Akram Akbar, Jing Guo, Junchao Duan</li>
+<li><strong>综合分 5.6</strong>　嵌入相关 0.86　质量 0.00</li>
+<li>实验关键词: closed-loop</li>
+<li>📝 TL;DR：（启发式）可通行度估计与应用：GeoNav3D helps wheeled quadrupeds navigate ramps, stairs and over</li>
+<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。实验线索：closed-loop</li>
+<li><a href="https://doi.org/10.24433/co.8453406.v1">DOI</a></li>
 <li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
-<li>摘要：Autonomous quadruped navigation over rough terrain has primarily focused on relatively open spaces, whereas navigation in such terrain within highly constrained environments remains largely unexplored. Existing methods typically assume the robot moves as commanded and approximate its shape with fixed geometric primitives, overlooking terrain-induced motion deviations and leg configurations, which are tolerable in open spaces but risk collisions in tight spaces. To fill this gap, we present Navigate By Abstraction (NBA), the first method for accurate quadruped navigation over rough terrain in h…</li>
-<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.19473</code> / <code>dislike</code></li>
+<li>摘要：GeoNav3D helps wheeled quadrupeds navigate ramps, stairs and overlapping floors. It preserves the support height selected during 3D path planning and assigns separate costs to drop-offs and exclusion boundaries. Across six terrains, GeoNav3D held all 12 goals in the recorded closed-loop trials and reduced travel within 0.80 m of obstacles and no-entry zones by 67.2% relative to widest–shortest search. Select <strong>Reproducible Run</strong> to run 216 graph searches, score 36 archived point cloud tomography paths and replay 84 recorded simulation runs. The capsule also checks LiDAR registration, controlle…</li>
+<li>反馈：<code>python -m paper_radar feedback like doi:10.24433/co.8453406.v1</code> / <code>dislike</code></li>
 </ul>
-<h2>自主导航（6）</h2>
-<h3>7. <a href="https://doi.org/10.5281/zenodo.25181592">Supplementary Dataset for Learning-Based Three-Dimensional Terrain Perception and Traversability Estimation in Autonomous Robots: A Systematic Literature Review</a></h3>
+<h3>5. <a href="https://doi.org/10.32604/cmc.2026.087423">Research on Adaptive Multi-Objective Optimization for Hybrid Path Planning-Based Bidirectional ACO Algorithm</a></h3>
 <ul>
-<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-14　|　来源：openalex</li>
-<li>作者：Muthi'ah Alamanda</li>
-<li><strong>综合分 5.2</strong>　嵌入相关 0.94　质量 0.00</li>
-<li>📝 TL;DR：（启发式）越野导航通用模型：This dataset provides supplementary materials supporting a systema</li>
-<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
-<li><a href="https://doi.org/10.5281/zenodo.25181592">DOI</a></li>
-<li>摘要：This dataset provides supplementary materials supporting a systematic literature review of learning-based three-dimensional terrain perception and traversability estimation for autonomous robots. The dataset comprises 44 selected studies and includes the literature search strategy, study classification, structured data extraction, quality assessment criteria and scores, and supporting data for the tables and figures presented in the manuscript. The materials are provided to support transparency, traceability, and reproducibility of the systematic review.</li>
-<li>反馈：<code>python -m paper_radar feedback like doi:10.5281/zenodo.25181592</code> / <code>dislike</code></li>
-</ul>
-<h3>8. <a href="https://arxiv.org/abs/2612.12609">HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning</a></h3>
-<ul>
-<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-08　|　来源：semantic_scholar</li>
-<li>作者：Wei Zhu, Zhong-Kai Gu, Irfan Tito Kurniawan, M. Hayashibe</li>
-<li><strong>综合分 4.4</strong>　嵌入相关 0.59　质量 0.11</li>
-<li>实验关键词: hardware experiment；作者最高 h-index: 30</li>
-<li>📝 TL;DR：（启发式）越野导航通用模型：This article introduces HU2NUT, a hierarchical deep reinforcement</li>
-<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。实验线索：hardware experiment</li>
-<li><a href="https://arxiv.org/pdf/2612.12609">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.12609">arXiv</a></li>
-<li>摘要：This article introduces HU2NUT, a hierarchical deep reinforcement learning (H-DRL) framework for HUman-aware HUmanoid Navigation over Uneven Terrain. Conventional humanoid navigation frameworks plan motions on simplified robot models, neglecting the low-level whole-body dynamics and the roughness of the terrain, while locomotion controllers trained with pure DRL tend to produce unnatural gaits. We propose a two-stage training framework comprising four learning pipelines. In the first stage, a low-level locomotion teacher policy is trained with imitation-based DRL, in which privileged terrain i…</li>
-<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.12609</code> / <code>dislike</code></li>
-</ul>
-<h3>9. <a href="https://doi.org/10.3389/frobt.2026.1974953">An end-to-end navigation decision-making method for UAVs based on improved TD3</a></h3>
-<ul>
-<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-11　|　来源：openalex</li>
-<li>作者：Yixun Chao, Maohui Ge</li>
-<li><strong>综合分 3.9</strong>　嵌入相关 0.69　质量 0.04</li>
-<li>作者最高 h-index: 12</li>
-<li>📝 TL;DR：（启发式）越野导航通用模型：Introduction To improve the autonomous navigation performance of u</li>
-<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
-<li><a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1974953/pdf">PDF</a> · <a href="https://doi.org/10.3389/frobt.2026.1974953">DOI</a></li>
+<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2027-01-01　|　来源：openalex</li>
+<li>作者：Thai-Viet Dang, Xuan-Manh Tran, Hoang-Long Pham, Sy-Thong Dinh, Dinh Quy Vu</li>
+<li><strong>综合分 5.4</strong>　嵌入相关 0.97　质量 0.03</li>
+<li>作者最高 h-index: 8</li>
+<li>📝 TL;DR：（启发式）可通行度估计与应用：Path planning constitutes a critical element in the control and a</li>
+<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
+<li><a href="https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_87423/TSP_CMC_87423.pdf">PDF</a> · <a href="https://doi.org/10.32604/cmc.2026.087423">DOI</a></li>
 <li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
-<li>摘要：Introduction To improve the autonomous navigation performance of unmanned aerial vehicles (UAVs) in a simulated obstacle environment, this paper proposes an end-to-end navigation policy learning method based on deep reinforcement learning (DRL). Methods First, a multi-scale geometric perception encoder is designed to explicitly compress depth maps into physically interpretable distance statistics, which are then concatenated with the UAV state vector to form a joint feature input, thereby enhancing the perception of environmental information. Second, the twin delayed deep deterministic policy …</li>
-<li>反馈：<code>python -m paper_radar feedback like doi:10.3389/frobt.2026.1974953</code> / <code>dislike</code></li>
+<li>摘要：Path planning constitutes a critical element in the control and autonomous navigation of mobile robots operating in complex, dynamic environments. Beyond merely determining a fundamentally feasible route to a target destination, these systems must continuously reconcile multiple conflicting operational metrics such as path length, trajectory smoothness, and collision-free clearance while executing real-time dynamic obstacle avoidance. To address these multidimensional challenges, this study proposes a novel hybrid path planning framework integrating a Bidirectional Ant Colony Optimization (BAC…</li>
+<li>反馈：<code>python -m paper_radar feedback like doi:10.32604/cmc.2026.087423</code> / <code>dislike</code></li>
 </ul>
-<h3>10. <a href="https://arxiv.org/abs/2612.20084">IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity</a></h3>
+<h3>6. <a href="https://doi.org/10.32604/cmc.2026.088322">An Improved T-Distribution-Based Chaotic Black-Winged Kite Algorithm for Three-Dimensional Cooperative Path Planning of Multiple UAVs</a></h3>
 <ul>
-<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-12　|　来源：arxiv, openalex</li>
-<li>作者：Yu Liu, Bosijin Zhang, Hubert Lim, Xu Liu, Xida Liu, Manni Cui 等</li>
-<li><strong>综合分 3.8</strong>　嵌入相关 0.55　质量 0.22</li>
-<li>备注: 24 pages, 17 figures, including supplementary material. Project page: https://valyentinee.github.io/IndoorUAV-v2/；实验关键词: project page；作者最高 h-index: 35</li>
-<li>📝 TL;DR：（启发式）越野导航通用模型：Enabling UAVs to follow natural-language instructions and navigate</li>
-<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。实验线索：project page 机构：peking university</li>
-<li><a href="https://arxiv.org/pdf/2612.20084">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.20084">arXiv</a></li>
-<li>摘要：Enabling UAVs to follow natural-language instructions and navigate safely through complex indoor environments remains a challenge. Although IndoorUAV provides an initial benchmark for indoor aerial vision-language navigation (VLN), its limited scene diversity and data scale, together with the absence of collision and aerodynamic modeling, restrict realistic training and evaluation. This paper introduces IndoorUAV-v2, a large-scale benchmark that combines diverse realistic indoor environments with physics-based flight simulation. Specifically, 10,000 indoor scenes are reconstructed using 2D Gau…</li>
-<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.20084</code> / <code>dislike</code></li>
-</ul>
-<h3>11. <a href="https://doi.org/10.1007/s10462-026-11783-4">Reinforcement learning with world models in the era of scale: from online imagination to world action models</a></h3>
-<ul>
-<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-12　|　来源：openalex</li>
-<li>作者：Wojciech Dąbrowicki, Andrzej Rusiecki</li>
-<li><strong>综合分 3.3</strong>　嵌入相关 0.59　质量 0.05</li>
-<li>作者最高 h-index: 14</li>
-<li>📝 TL;DR：（启发式）越野导航通用模型：In World Model Reinforcement Learning (WM-RL), agents learn a para</li>
-<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
-<li><a href="https://www.researchsquare.com/article/rs-11327969/latest.pdf">PDF</a> · <a href="https://doi.org/10.1007/s10462-026-11783-4">DOI</a></li>
+<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2027-01-01　|　来源：openalex</li>
+<li>作者：Wenli Lei, Yang Xu, Tianwu Yao, Wenlong Tao</li>
+<li><strong>综合分 5.3</strong>　嵌入相关 0.96　质量 0.02</li>
+<li>作者最高 h-index: 6</li>
+<li>📝 TL;DR：（启发式）可通行度估计与应用：To address the challenges of high search dimensionality, complex</li>
+<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
+<li><a href="https://www.techscience.com/files/onlinefirst/2026/10.3/TSP_CMC_88322/TSP_CMC_88322.pdf">PDF</a> · <a href="https://doi.org/10.32604/cmc.2026.088322">DOI</a></li>
 <li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
-<li>摘要：In World Model Reinforcement Learning (WM-RL), agents learn a parameterized model of environmental dynamics that serves as the basis for planning, imagination-based policy training, or synthetic data generation in decision making tasks. From 2019 to 2026, the field has undergone substantial change. What initially started as an effort to improve efficiency in visual control tasks has become an increasingly important component of interdisciplinary AI infrastructure. Large video-based world foundation models are increasingly used for simulation and data generation in autonomous driving and roboti…</li>
-<li>反馈：<code>python -m paper_radar feedback like doi:10.1007/s10462-026-11783-4</code> / <code>dislike</code></li>
+<li>摘要：To address the challenges of high search dimensionality, complex constraints, and susceptibility to local optima in multi-Unmanned Aerial Vehicle (UAV) cooperative path planning within complex 3D environments, an improved t-distribution-based chaotic Black-winged Kite Algorithm (ITCBKA) is proposed and applied to three-dimensional cooperative path planning for multiple UAVs. First, a multi-UAV three-dimensional cooperative path planning model is developed, and the fitness function is formulated by considering environmental constraints, trajectory quality, cooperative safety, and other relevant…</li>
+<li>反馈：<code>python -m paper_radar feedback like doi:10.32604/cmc.2026.088322</code> / <code>dislike</code></li>
 </ul>
-<h3>12. <a href="https://seriesofconference.com/index.php/SCJ/article/view/830">Integrating World Models with Vision-Language-Action Models: A Survey on Methods, Performance, and Deployment Challenges</a></h3>
+<h3>7. <a href="https://doi.org/10.5194/isprs-archives-l-2-w2-2026-47-2026">From Infrastructure Mapping towards autonomous Navigation: preliminary Assessment of low-cost LiDAR Mapping Platforms</a></h3>
 <ul>
-<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-31　|　来源：openalex</li>
-<li>作者：Yuyang Cheng</li>
-<li><strong>综合分 2.8</strong>　嵌入相关 0.52　质量 0.00</li>
-<li>📝 TL;DR：（启发式）越野导航通用模型：World Models (WMs) predict future states through learned transitio</li>
-<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
+<li>子方向：越野可通行度导航 / 可通行度估计与应用　|　日期：2026-12-14　|　来源：openalex</li>
+<li>作者：Valentina Bonora, Marco Fabbri, Michael Franci, Emanuele Nencioni, Monica Meocci, Adriano Alessandrini</li>
+<li><strong>综合分 5.3</strong>　嵌入相关 0.90　质量 0.00</li>
+<li>实验关键词: open-source</li>
+<li>📝 TL;DR：（启发式）可通行度估计与应用：Mobile LiDAR data can support both road infrastructure management</li>
+<li>💡 理由：与「可通行度估计与应用」的兴趣画像最接近。实验线索：open-source</li>
+<li><a href="https://doi.org/10.5194/isprs-archives-l-2-w2-2026-47-2026">DOI</a></li>
 <li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
-<li>摘要：World Models (WMs) predict future states through learned transition functions, enabling foresight in decision-making. Vision-Language-Action Models (VLAs) map visual and linguistic inputs directly to actions, excelling in semantic generalization. However, when used independently, VLAs lack physical reasoning and fail in long-horizon tasks due to compounding errors, while WMs cannot generate executable actions despite their predictive capacity. These complementary limitations drive the integration of WMs with VLAs, shifting embodied intelligence from reactive to predictive control. This survey …</li>
-<li>反馈：<code>python -m paper_radar feedback like title:integrating world models with vision language action models a survey on methods performance and deployment challenges</code> / <code>dislike</code></li>
+<li>摘要：Mobile LiDAR data can support both road infrastructure management and the generation of spatial information for autonomous navigation, but the quality requirements of these applications differ. This study investigates two relatively low-cost mapping configurations tested along the same route in a university parking area using a small electric golf cart. A Stonex X70GO integrated SLAM system provided a reference point cloud, while data from a Hesai AT128 automotive LiDAR, operated without GNSS or inertial support, were processed using open-source KISS-SLAM and registered to the reference by ICP…</li>
+<li>反馈：<code>python -m paper_radar feedback like doi:10.5194/isprs-archives-l-2-w2-2026-47-2026</code> / <code>dislike</code></li>
+</ul>
+<h2>自主导航（5）</h2>
+<h3>8. <a href="https://arxiv.org/abs/2612.21380">DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models</a></h3>
+<ul>
+<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-14　|　来源：arxiv</li>
+<li>作者：Xiangyu Huang, Zhenlin Hua, Qiaoan Shen, Han Zhou, Shounak Sural, Ragunathan Rajkumar</li>
+<li><strong>综合分 6.6</strong>　嵌入相关 0.83　质量 0.22</li>
+<li>备注: 20 pages, 12 figures, 5 numbered tables, including appendix. Project page: https://drivedistill.github.io/. Code: https:；实验关键词: nuscenes, bench2drive, github.com, project page；作者最高 h-index: 65</li>
+<li>📝 TL;DR：（启发式）越野导航通用模型：Vision-Language-Action (VLA) models enable autonomous driving with</li>
+<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。摘要里有代码链接 实验线索：nuscenes、bench2drive、github.com</li>
+<li><a href="https://arxiv.org/pdf/2612.21380">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.21380">arXiv</a> · <a href="https://github.com/jehrenstonemann/DriveDistill">代码</a></li>
+<li>摘要：Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation. Validated across two structurally distinct VLAs, SimLingo and OmniDrive, DriveDistill achieves 4.5x and 8.1x faster vision-language inference, respectively, while accelerating vision-only driving by up to …</li>
+<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.21380</code> / <code>dislike</code></li>
+</ul>
+<h3>9. <a href="https://arxiv.org/abs/2612.23092">BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End</a></h3>
+<ul>
+<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-14　|　来源：arxiv</li>
+<li>作者：Sangram Rout</li>
+<li><strong>综合分 6.1</strong>　嵌入相关 0.95　质量 0.00</li>
+<li>备注: 4 pages, 3 figures, 4 tables；实验关键词: closed-loop</li>
+<li>📝 TL;DR：（启发式）越野导航通用模型：Vision-language-action (VLA) models turn camera images and an inst</li>
+<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。实验线索：closed-loop</li>
+<li><a href="https://arxiv.org/pdf/2612.23092">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.23092">arXiv</a></li>
+<li>摘要：Vision-language-action (VLA) models turn camera images and an instruction into robot actions, and are usually served on GPUs. Ternary (1.58-bit) weights make edge FPGAs a plausible target. We run BitVLA, a 2.82-billion-parameter ternary VLA, end to end on an AMD Kria KV260 board. Four fabric engines stream the ternary matrices from DDR, and an integer attention unit of our own serves both the language model and the vision encoder. The method rests on three rules. Every build must return its baseline's output bytes on the board. Every change of arithmetic becomes a new baseline, tied through a …</li>
+<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.23092</code> / <code>dislike</code></li>
+</ul>
+<h3>10. <a href="https://arxiv.org/abs/2612.24279">Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution</a></h3>
+<ul>
+<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-15　|　来源：arxiv</li>
+<li>作者：Weicheng Zheng, Qiao Sun, Bin Zhang, Baoyun Wang, Wenbo Wang, Fei Su 等</li>
+<li><strong>综合分 5.4</strong>　嵌入相关 0.86　质量 0.16</li>
+<li>刊会: NeurIPS；备注: 1st place solution of the nuReasoning Challenge 2026, presented at the NeurIPS 2026 Workshop on World Models in Physical；实验关键词: github.com</li>
+<li>📝 TL;DR：（启发式）越野导航通用模型：Autonomous driving is multimodal, and modern end-to-end planners,</li>
+<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。刊会线索：NeurIPS 摘要里有代码链接 实验线索：github.com</li>
+<li><a href="https://arxiv.org/pdf/2612.24279">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.24279">arXiv</a> · <a href="https://github.com/Tsinghua-MARS-Lab/AgenticDrive">代码</a></li>
+<li>摘要：Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise. A coding agent with tools judges such scenes well bu…</li>
+<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.24279</code> / <code>dislike</code></li>
+</ul>
+<h3>11. <a href="https://arxiv.org/abs/2612.22486">PIVOT: Local Adaptation with Global Intent for Human-Aware Vision-Language Navigation</a></h3>
+<ul>
+<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-14　|　来源：arxiv</li>
+<li>作者：Zejun Wei, Jiehao Luo, Jintao Cheng, Shiyang Chen, Weiqi Wang, Bohan Guo 等</li>
+<li><strong>综合分 4.9</strong>　嵌入相关 0.88　质量 0.02</li>
+<li>作者最高 h-index: 6</li>
+<li>📝 TL;DR：（启发式）越野导航通用模型：Vision-language navigation in dynamic social environments requires</li>
+<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
+<li><a href="https://arxiv.org/pdf/2612.22486">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.22486">arXiv</a></li>
+<li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
+<li>摘要：Vision-language navigation in dynamic social environments requires robots to adapt local execution to human interactions while preserving the original navigation intent. Existing advances in multimodal understanding and human-aware navigation improve responses to humans, yet the connection between local adaptation and continued task execution remains underexplored. We present PIVOT, an intent-preserving framework organized around Preserve, Foresee, Intervene, and Reconnect. PIVOT anticipates outcomes across alternative executions toward the same goal to guide local intervention. Goal-preservin…</li>
+<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.22486</code> / <code>dislike</code></li>
+</ul>
+<h3>12. <a href="https://arxiv.org/abs/2612.21161">Which VLAs Learn a Grasp That Transfers to New Object Positions?</a></h3>
+<ul>
+<li>子方向：自主导航 / 越野导航通用模型　|　日期：2026-12-13　|　来源：arxiv</li>
+<li>作者：Zhengcheng Shen, Florian Fleckner, Jiaming Wang, Van Minh Do, Volodymyr Shcherbyna, Huajian Zeng 等</li>
+<li><strong>综合分 4.9</strong>　嵌入相关 0.86　质量 0.07</li>
+<li>作者最高 h-index: 18</li>
+<li>📝 TL;DR：（启发式）越野导航通用模型：Vision-language-action (VLA) models are commonly evaluated end to</li>
+<li>💡 理由：与「越野导航通用模型」的兴趣画像最接近。未调用大模型，相关度来自嵌入预筛。</li>
+<li><a href="https://arxiv.org/pdf/2612.21161">PDF (arXiv preprint)</a> · <a href="https://arxiv.org/abs/2612.21161">arXiv</a></li>
+<li>探索位：这条不是纯按分数挤进来的，用来补一个还没被代表的方向</li>
+<li>摘要：Vision-language-action (VLA) models are commonly evaluated end to end, where one policy must locate the target, reach it, grasp it, and complete the task. When such a policy fails under a distribution shift, the final score does not reveal which part of this chain failed. For instance, on the position swap of LIBERO-PRO, eight policies that achieve 96.8 to 100% on LIBERO-Object fall to 0 to 18%, and this collapse does not show whether their grasping ability itself fails to generalize. To isolate this ability, we introduce Sketch, a modular evaluation harness that grounds the target, moves the …</li>
+<li>反馈：<code>python -m paper_radar feedback like arxiv:2612.21161</code> / <code>dislike</code></li>
 </ul></body>
