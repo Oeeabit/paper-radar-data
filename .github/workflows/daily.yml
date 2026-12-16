@@ -3,7 +3,7 @@ name: paper-radar daily
 # Copy to .github/workflows/daily.yml in the deployment repository.
 "on":
   schedule:
-    - cron: "29 5 * * *" # 每天北京时间 11:40（UTC 03:40）
+    - cron: "0 7 * * *"  # 每天北京时间 11:40（UTC 03:40）
   workflow_dispatch:
     inputs:
       days:
