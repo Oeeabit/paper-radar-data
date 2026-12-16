@@ -24,5 +24,7 @@ jobs:
     with:
       days: ${{ inputs.days || '' }}
       dry_run: ${{ inputs.dry_run || false }}
-    # If cross-organization inheritance is unavailable, map each secret by name.
-    secrets: inherit
+    # 仅传递飞书推送所需的两个密钥，实际值保存在 GitHub Secrets。
+    secrets:
+      FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+      FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
