@@ -91,6 +91,7 @@ topics:
     query: terrain
     extra_queries:
       - off-road navigation
+      - unstructured environments
       - terrain mapping
       - traversal cost
       - robot terrain interaction
