@@ -81,25 +81,21 @@ topics:
     description: Traversability prediction, assessment, and analysis for ground 
       vehicles and mobile robots in off-road, unstructured environments. Focus 
       on methods for estimating terrain traversability, navigation costs, and 
-      mobility risks; platform-conditioned traversability analysis for 
-      heterogeneous wheeled, tracked, and legged robots; and cross-embodiment 
-      adaptation accounting for differences in morphology and mobility 
-      capabilities. Topics include semantic and geometric perception fusion, 
-      fusion of proprioceptive and exteroceptive sensing, self-supervised 
-      traversability learning, and vehicle–terrain or robot–terrain interaction 
-      modeling involving traction, slip, stability, and deformable terrain.
-    query: traversability
+      mobility risks; robot terrain interaction analysis; vehicle-terrain 
+      dynamics learning; platform-conditioned traversability analysis for 
+      heterogeneous wheeled, tracked, and legged robots. Topics include semantic
+      and geometric perception fusion, fusion of proprioceptive and 
+      exteroceptive sensing, self-supervised traversability learning, and 
+      vehicle–terrain or robot–terrain interaction modeling involving traction, 
+      slip, stability, and deformable terrain.
+    query: terrain
     extra_queries:
       - off-road navigation
       - terrain mapping
       - traversal cost
-    positive:
-      - id: DOI:10.1109/TITS.2022.3150328
-        title: How Rough Is the Path? Terrain Traversability Estimation for 
-          Local and Global Path Planning
-      - id: DOI:10.1109/ICRA48891.2023.10160856
-        title: How Does It Feel? Self-Supervised Costmap Learning for Off-Road 
-          Vehicle Traversability
+      - robot terrain interaction
+      - traversability analysis
+    positive: []
     negative: []
   - id: navigation_model_papers
     direction: 自主导航
