@@ -95,6 +95,7 @@ topics:
       - terrain mapping
       - traversal cost
       - robot terrain interaction
+      - vehicle terrain interaction dynamics
       - traversability analysis
     positive: []
     negative: []
